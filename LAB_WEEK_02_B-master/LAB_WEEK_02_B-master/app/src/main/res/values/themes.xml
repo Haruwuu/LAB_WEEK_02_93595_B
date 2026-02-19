@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.LAB_WEEK_02" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- keep defaults -->
+    </style>
+
+    <style name="Theme.LAB_WEEK_02_B" parent="Theme.Material3.DayNight.NoActionBar"/>
+
+    <!-- custom styles per modul -->
+    <style name="text_input" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_margin">8dp</item>
+    </style>
+    <style name="button">
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:layout_gravity">center</item>
+    </style>
+    <style name="text_display">
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_height">40dp</item>
+    </style>
+    <style name="screen_margin">
+        <item name="android:layout_margin">12dp</item>
+    </style>
+</resources>
